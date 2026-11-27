@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  /* Added a subtle dark overlay to the background for a more professional look */
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1548&auto=format&fit=crop")
+      no-repeat center center/cover;
+}
+
+.login-container > .login-card {
+  width: 25rem;
+  padding: 2.5rem 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.25rem;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  transition: transform 0.3s ease-in-out;
+}
+
+.login-container > .login-card:hover {
+  transform: translateY(-5px);
+}
+
+.login-card .login-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.login-card .login-title::first-letter {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: #1dd5c6; /* Professional Teal */
+  text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.4);
+  line-height: 0.8;
+  margin-right: 2px;
+}
+
+.login-title + form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login-form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0.5rem 0.5rem 0 0;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-bottom: 2px solid #1dd5c6; /* Matched to Teal */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.password-eye-icon {
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #fff !important;
+  border: none;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0 0.5rem 0 0;
+}
+
+.login-button {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  background: linear-gradient(
+    90deg,
+    #6fe95d,
+    #1dd5c6
+  ); /* Refined Green to Teal gradient */
+  border: none;
+  border-radius: 2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(29, 213, 198, 0.4);
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  background: linear-gradient(90deg, #40b862, #6bfff5);
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(29, 213, 198, 0.6);
+}
+
+.login-button:active {
+  transform: scale(0.98);
+}
